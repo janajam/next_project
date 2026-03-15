@@ -7,8 +7,6 @@ import { prisma } from "../../../prisma/lib/Prisma"
 
 export async function GET(request: NextRequest) {
     const products = await prisma.product.findMany()
-      console.log('geeeeeet',products)
-  
     return NextResponse.json(products)
 }
 
